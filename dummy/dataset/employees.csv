@@ -1,0 +1,26 @@
+employee_id,name,department,role,location,salary,experience_years,performance_rating
+1,Alice Johnson,Engineering,Senior Engineer,North,92000,7,4.7
+2,Bob Smith,Sales,Account Executive,South,54000,3,4.1
+3,Carol Davis,Engineering,Staff Engineer,West,112000,10,4.9
+4,David Miller,Marketing,Content Lead,East,61000,4,4.2
+5,Eva Martinez,HR,HR Specialist,North,49000,2,3.9
+6,Frank Wilson,Sales,Regional Manager,West,84000,8,4.6
+7,Grace Lee,Finance,Financial Analyst,East,76000,6,4.5
+8,Henry Taylor,Engineering,Backend Engineer,South,74000,4,4.3
+9,Irene Patel,Finance,Controller,North,98000,9,4.8
+10,Jack Brown,Marketing,SEO Specialist,West,47000,2,3.8
+11,Karen White,Operations,Ops Coordinator,East,52000,3,4.0
+12,Liam Harris,Engineering,Frontend Engineer,North,79000,5,4.4
+13,Maya Clark,Sales,Sales Associate,East,44000,1,3.7
+14,Nathan Lewis,Operations,Supply Manager,South,71000,6,4.3
+15,Olivia Walker,HR,Talent Lead,West,68000,5,4.4
+16,Paul Hall,Finance,Junior Analyst,South,53000,2,4.0
+17,Quinn Allen,Engineering,QA Engineer,East,65000,3,4.2
+18,Rachel Young,Marketing,Brand Manager,North,82000,7,4.6
+19,Samuel King,Sales,Account Manager,North,63000,4,4.1
+20,Tina Wright,Operations,Logistics Analyst,West,58000,3,4.0
+21,Uma Scott,Engineering,Data Engineer,West,95000,6,4.7
+22,Victor Green,Finance,Tax Specialist,East,69000,5,4.2
+23,Wendy Baker,HR,Payroll Officer,South,51000,3,4.1
+24,Xavier Adams,Marketing,Growth Analyst,South,66000,4,4.3
+25,Yara Nelson,Sales,Enterprise Rep,West,89000,7,4.6

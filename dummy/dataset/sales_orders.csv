@@ -1,0 +1,31 @@
+order_id,order_date,product,category,region,channel,quantity,unit_price,revenue,profit
+1001,2026-01-05,Laptop Pro 14,Electronics,North,Online,2,1200,2400,480
+1002,2026-01-08,Smartphone X,Electronics,South,Retail,3,700,2100,360
+1003,2026-01-12,Tablet Air,Electronics,East,Online,2,450,900,165
+1004,2026-01-15,Ergonomic Chair,Furniture,West,Corporate,4,320,1280,295
+1005,2026-01-19,Standing Desk,Furniture,North,Corporate,2,580,1160,260
+1006,2026-01-22,27in Monitor,Electronics,South,Online,3,300,900,145
+1007,2026-01-26,Mechanical Keyboard,Accessories,East,Online,6,110,660,180
+1008,2026-01-30,Wireless Mouse,Accessories,West,Retail,10,45,450,150
+1009,2026-02-03,Noise-Cancel Headset,Accessories,North,Online,5,160,800,200
+1010,2026-02-06,Laptop Pro 14,Electronics,West,Corporate,3,1200,3600,720
+1011,2026-02-10,Smartphone X,Electronics,North,Retail,4,700,2800,490
+1012,2026-02-14,Office Lamp,Furniture,East,Retail,7,65,455,140
+1013,2026-02-18,Tablet Air,Electronics,South,Online,3,450,1350,240
+1014,2026-02-21,Ergonomic Chair,Furniture,East,Corporate,2,320,640,150
+1015,2026-02-25,USB-C Hub,Accessories,West,Online,8,55,440,135
+1016,2026-03-02,27in Monitor,Electronics,North,Corporate,5,300,1500,240
+1017,2026-03-05,Standing Desk,Furniture,South,Corporate,1,580,580,130
+1018,2026-03-09,Smartphone X,Electronics,East,Online,2,700,1400,245
+1019,2026-03-13,Mechanical Keyboard,Accessories,West,Retail,4,110,440,120
+1020,2026-03-17,Laptop Pro 14,Electronics,East,Online,1,1200,1200,235
+1021,2026-03-20,Webcam HD,Accessories,South,Online,6,85,510,160
+1022,2026-03-24,Bookshelf Oak,Furniture,North,Retail,3,210,630,175
+1023,2026-03-28,Wireless Mouse,Accessories,East,Online,12,45,540,185
+1024,2026-04-02,Noise-Cancel Headset,Accessories,West,Corporate,4,160,640,165
+1025,2026-04-05,Tablet Air,Electronics,North,Retail,2,450,900,160
+1026,2026-04-09,Office Lamp,Furniture,South,Online,5,65,325,95
+1027,2026-04-12,27in Monitor,Electronics,West,Online,4,300,1200,195
+1028,2026-04-16,Standing Desk,Furniture,East,Corporate,2,580,1160,255
+1029,2026-04-20,Laptop Pro 14,Electronics,South,Corporate,2,1200,2400,480
+1030,2026-04-24,USB-C Hub,Accessories,North,Retail,9,55,495,150

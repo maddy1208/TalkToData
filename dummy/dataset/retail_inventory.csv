@@ -1,0 +1,21 @@
+sku,item_name,category,supplier,warehouse,unit_price,stock_qty,reorder_level
+INV-101,USB-C Charging Cable,Accessories,VoltTech,North,18.5,240,60
+INV-102,Laptop Sleeve 14in,Accessories,UrbanGear,West,32.0,115,40
+INV-103,Bluetooth Speaker,Audio,SoundWave,South,65.0,48,30
+INV-104,Wireless Earbuds,Audio,SoundWave,East,89.0,22,35
+INV-105,HD Webcam 1080p,Peripherals,OptiView,North,75.0,64,25
+INV-106,Ergonomic Footrest,Furniture,ComfortPro,West,42.0,30,20
+INV-107,Monitor Arm Dual,Furniture,ComfortPro,East,129.0,18,15
+INV-108,SSD 1TB NVMe,Storage,FlashCore,North,94.0,85,30
+INV-109,External HDD 2TB,Storage,FlashCore,South,72.0,53,25
+INV-110,Mechanical Switch Pack,Peripherals,KeyCraft,West,29.5,140,50
+INV-111,Smart Power Strip,Electronics,VoltTech,East,38.0,76,25
+INV-112,LED Desk Lamp,Furniture,LumeDesign,South,54.0,41,20
+INV-113,Noise Isolating Mic,Audio,SoundWave,North,112.0,19,20
+INV-114,4K DisplayPort Cable,Accessories,VoltTech,West,24.0,190,45
+INV-115,Aluminum Laptop Stand,Accessories,UrbanGear,East,46.0,68,25
+INV-116,Drawing Tablet Mini,Peripherals,OptiView,South,118.0,14,15
+INV-117,SD Card 256GB,Storage,FlashCore,North,34.0,130,40
+INV-118,Conference Speakerphone,Audio,OptiView,West,165.0,11,10
+INV-119,Mesh Lumbar Cushion,Furniture,ComfortPro,East,36.0,82,30
+INV-120,Thunderbolt Dock,Electronics,VoltTech,South,210.0,16,12

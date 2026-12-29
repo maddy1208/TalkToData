@@ -1,0 +1,21 @@
+student_id,student_name,program,semester,math_score,science_score,cs_score,attendance_pct
+S001,Aarav Nair,Computer Science,4,88,84,94,95
+S002,Bella Fernandez,Data Science,4,92,89,91,92
+S003,Caleb Brooks,Information Tech,2,74,78,82,86
+S004,Divya Krishnan,Computer Science,6,95,90,96,98
+S005,Ethan Murphy,Data Science,2,69,73,77,81
+S006,Fatima Zahra,Information Tech,4,85,82,87,90
+S007,George Novak,Computer Science,6,79,75,88,84
+S008,Hannah Kim,Data Science,6,91,93,89,94
+S009,Isaac Osei,Information Tech,2,64,70,74,76
+S010,Julia Rossi,Computer Science,4,83,86,90,91
+S011,Kabir Mehta,Data Science,4,77,81,84,88
+S012,Laura Chen,Information Tech,6,89,85,92,93
+S013,Mateo Silva,Computer Science,2,72,68,79,80
+S014,Nadia Hassan,Data Science,6,94,91,95,97
+S015,Owen Parker,Information Tech,4,68,72,76,79
+S016,Priya Sharma,Computer Science,6,90,88,93,96
+S017,Ryan Foster,Data Science,2,75,79,81,85
+S018,Sofia Petrova,Information Tech,4,86,84,89,92
+S019,Tariq Ali,Computer Science,2,70,74,80,82
+S020,Zoe Bennett,Data Science,4,84,87,88,90

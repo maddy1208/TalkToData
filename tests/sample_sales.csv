@@ -1,0 +1,13 @@
+OrderID,Product,Region,Revenue,Profit,Quantity
+1001,Laptop,North,1200,220,2
+1002,Phone,South,800,140,3
+1003,Tablet,East,450,75,2
+1004,Laptop,West,1500,280,2
+1005,Phone,North,900,160,4
+1006,Monitor,South,300,45,3
+1007,Tablet,East,500,90,2
+1008,Phone,West,750,125,3
+1009,Keyboard,North,180,55,6
+1010,Monitor,East,620,110,2
+1011,Laptop,South,1350,250,1
+1012,Headset,West,240,65,4
