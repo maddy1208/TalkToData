@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # TalkToData — Basic Working Prototype (V1)
 
 **TalkToData** is an offline-capable, cross-platform natural-language data analytics prototype built with **Python 3.10+**, **Streamlit**, **Pandas**, **SQLite**, **SQLGlot**, **Plotly**, and **Pytest**.
@@ -122,3 +123,7 @@ TalkToData/
 - `docs/VIVA_QUESTIONS.md` — 45 technical & project viva Q&As
 - `docs/DEMONSTRATION_GUIDE.md` — 3–5 minute live demo script
 - `docs/TROUBLESHOOTING.md` — Common errors and fixes
+=======
+# TalkToData
+v1 of  TalkToData a deterministic rule-based Text-to-SQL engine.
+>>>>>>> 2859e3d8c4571a0f8c036203fc0a01e35d8d160c
